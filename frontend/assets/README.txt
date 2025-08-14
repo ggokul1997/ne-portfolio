@@ -1,0 +1,1 @@
+Place your resume PDF here named 'resume.pdf' (update link in index.html if you change the name).
